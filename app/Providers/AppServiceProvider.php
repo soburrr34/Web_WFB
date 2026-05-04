@@ -19,6 +19,17 @@ class AppServiceProvider extends ServiceProvider
      */
     public function boot(): void
     {
-        //
+        \Illuminate\Support\Facades\Gate::define('role', function ($user, $roles) {
+            if (!is_array($roles)) {
+                $roles = [$roles];
+            }
+            
+            // Allow Guest if table_number is set and 'user' role is allowed
+            if (!$user && session('table_number') && in_array('user', $roles)) {
+                return true;
+            }
+
+            return $user && in_array($user->role, $roles);
+        });
     }
 }
