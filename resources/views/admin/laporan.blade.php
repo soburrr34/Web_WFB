@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Laporan Pesanan - Fina Berry</title>
-    <link rel="icon" type="image/x-icon" href="{{ asset('images/logo.jpg') }}">
+    <link rel="icon" type="image/jpeg" href="{{ asset('images/logo.jpg') }}">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
@@ -41,9 +41,12 @@
 <body class="hero-gradient min-h-screen">
     <div class="container mx-auto px-6 py-12">
         <div class="flex flex-col md:flex-row md:items-center justify-between mb-12 gap-6">
-            <div>
-                <h1 class="text-4xl font-bold mb-2">Laporan Penjualan</h1>
-                <p class="text-gray-400">Data seluruh transaksi yang terjadi di Warung Fina Berry</p>
+            <div class="flex items-center space-x-4">
+                <img src="{{ asset('images/logo.jpg') }}" class="w-16 h-16 rounded-full border-2 border-emerald-500/30">
+                <div>
+                    <h1 class="text-4xl font-bold mb-2">Laporan Penjualan</h1>
+                    <p class="text-gray-400">Data seluruh transaksi yang terjadi di Warung Fina Berry</p>
+                </div>
             </div>
             <div class="flex items-center space-x-4">
                 <a href="{{ route('dashboard') }}" class="glass px-6 py-3 rounded-xl font-semibold text-sm flex items-center space-x-2 hover:bg-white/5 transition-all">

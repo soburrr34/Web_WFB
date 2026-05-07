@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Edit Menu - Fina Berry</title>
+    <link rel="icon" type="image/jpeg" href="{{ asset('images/logo.jpg') }}">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest"></script>
@@ -49,9 +50,12 @@
         <div class="max-w-3xl mx-auto">
             <!-- Header -->
             <div class="flex items-center justify-between mb-12">
-                <div>
-                    <h1 class="text-4xl font-bold mb-2">Edit Menu</h1>
-                    <p class="text-gray-400">Sesuaikan detail untuk <span class="text-white">{{ $menu->name }}</span></p>
+                <div class="flex items-center space-x-4">
+                    <img src="{{ asset('images/logo.jpg') }}" class="w-16 h-16 rounded-full border-2 border-emerald-500/30">
+                    <div>
+                        <h1 class="text-4xl font-bold mb-2">Edit Menu</h1>
+                        <p class="text-gray-400">Sesuaikan detail untuk <span class="text-white">{{ $menu->name }}</span></p>
+                    </div>
                 </div>
                 <a href="{{ route('menu.index') }}" class="glass px-6 py-3 rounded-xl font-semibold text-sm flex items-center space-x-2 hover:bg-white/5 transition-all">
                     <i data-lucide="arrow-left" class="w-4 h-4"></i>
